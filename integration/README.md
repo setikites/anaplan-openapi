@@ -252,6 +252,9 @@ one, which is how these tests reach the log without the UI. The spec declares th
 as `correlationId` and no longer shares the `TaskId` parameter, whose scoping rule — a task
 resolves only under the parent that created it — does not describe this route.
 
+The same page says Anaplan removes optimizer logs 48 hours after the last access. That
+limit comes from the documentation. It is not live-tested.
+
 ### NO ACCESS model role is masked as `404` (issue #225)
 
 Live testing with a certificate principal holding the **NO ACCESS** role on model

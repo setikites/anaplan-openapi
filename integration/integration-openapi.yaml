@@ -5450,6 +5450,7 @@ paths:
         *   `actionId` must be the optimizer action ID. In `GET /models/{modelId}/actions`, this action has `actionType` `OPTIMIZER`.
         *   `correlationId` must be the task ID of a process that runs the optimizer action.
         *   The response body is raw log text. The content type is `text/plain`.
+        *   Anaplan removes the log 48 hours after the last access.
         *   This is the only `optimizeActions` route that returns a response.
       tags:
       - Bulk Other
