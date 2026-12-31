@@ -11307,7 +11307,7 @@
       "response_note": "no documented 2xx JSON response schema \u2014 probe a read operation to learn it"
     },
     "getWorkspacesByWorkspaceidModelsByModelidOptimizeactionsByActionidTasksByCorrelationidSolutionlogs": {
-      "description": "Minimum role: Workspace Administrator.\n\nDownload the solver log from an optimizer action. Use the log to see how the solver got a result or why no solution was found.\n\n**Notes**:\n\n*   `actionId` must be the optimizer action ID. In `GET /models/{modelId}/actions`, this action has `actionType` `OPTIMIZER`.\n*   `correlationId` must be the task ID of a process that runs the optimizer action.\n*   The response body is raw log text. The content type is `text/plain`.\n*   This is the only `optimizeActions` route that returns a response.",
+      "description": "Minimum role: Workspace Administrator.\n\nDownload the solver log from an optimizer action. Use the log to see how the solver got a result or why no solution was found.\n\n**Notes**:\n\n*   `actionId` must be the optimizer action ID. In `GET /models/{modelId}/actions`, this action has `actionType` `OPTIMIZER`.\n*   `correlationId` must be the task ID of a process that runs the optimizer action.\n*   The response body is raw log text. The content type is `text/plain`.\n*   Anaplan removes the log 48 hours after the last access.\n*   This is the only `optimizeActions` route that returns a response.",
       "parameters": [
         {
           "name": "workspaceId",
